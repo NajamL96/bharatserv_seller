@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "661521196410",
+    "project_id": "bharatserve-b7689",
+    "storage_bucket": "bharatserve-b7689.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661521196410:android:5b37721d56cfedd50ca2c3",
+        "android_client_info": {
+          "package_name": "com.bharatserv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "661521196410-drag58qc0irj378f8e7q052csalfqj8q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bharatserv",
+            "certificate_hash": "4822c77e53312194b3a94eccbb9bc1b40c397278"
+          }
+        },
+        {
+          "client_id": "661521196410-jmupmrgffc7c2l5813rmvvrpclpdbiha.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bharatserv",
+            "certificate_hash": "c2150bae63b6670e8b0bd6cf262c8d478697de1f"
+          }
+        },
+        {
+          "client_id": "661521196410-06s19fqr65hpvqd578kge47j7u6iskjs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg8tj8ZVnqJpJAozV1MxjxJ4xg0_3lEUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "661521196410-06s19fqr65hpvqd578kge47j7u6iskjs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661521196410:android:3e55492cab80fd7b0ca2c3",
+        "android_client_info": {
+          "package_name": "com.bharatserv_seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "661521196410-06s19fqr65hpvqd578kge47j7u6iskjs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg8tj8ZVnqJpJAozV1MxjxJ4xg0_3lEUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "661521196410-06s19fqr65hpvqd578kge47j7u6iskjs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
